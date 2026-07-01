@@ -1,0 +1,5 @@
+---
+package_name: nginx
+app_dir: /opt/myapp
+nginx_port: 80
+server_name: myserver
